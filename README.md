@@ -1,31 +1,39 @@
-# Hi, I’m Soulaimane Jad Bajilali 👋
+![A Discord bot, a 3D face scan and a strategy game map](./banner.png)
 
-I study computer science at **INSA Lyon** and build tools for Discord communities. I also tutor first-year engineering students in mathematics.
+[![LinkedIn](./linkedin.svg)](https://www.linkedin.com/in/soulaimane-jad-bajilali-470b5022a/) [![Email](./email.svg)](mailto:souly.jad@gmail.com) [![Toppy](./toppy.svg)](https://toppy.app)
 
-I’m looking for a **three-month software engineering internship starting in mid-June 2027**. I’m open to opportunities worldwide and exploring **apprenticeships in France from September 2027**.
+## Hey, I’m Soulaimane Jad Bajilali 👋
 
-[LinkedIn](https://www.linkedin.com/in/soulaimane-jad-bajilali-470b5022a/) · [Toppy](https://toppy.app)
+Most people call me **Souly**. I’m a computer science student at [INSA Lyon](https://www.insa-lyon.fr/en), graduating in 2029. I like working on both sides of a button, from how it feels to click it to what happens on the server when you do.
 
-## Selected projects
+### Things I’ve built
 
-### [Toppy](https://toppy.app) · Discord community management
+- **[Toppy](https://toppy.app)** is a Discord bot and web dashboard I built and deployed on my own. My favorite detail is the save bar. Change a role, edit a welcome message, switch the XP system on, and you can still save or discard everything in one click.
+- **3D facial reconstruction** was a five-person project to help design custom orthotics. I wrote most of the pipeline. The tricky part was keeping details like the nose and lips sharp when combining 50 views. When a frame aligns poorly, the code looks for a replacement taken from a similar angle.
 
-I built and deployed a Discord bot and a web dashboard for managing roles, support tickets and moderation. The dashboard tracks unsaved changes across settings so admins can review and confirm them in one place.
+  <details>
+  <summary>How do you tell when a face scan goes wrong?</summary>
 
-I designed the MySQL schema and built an Express API that lets the dashboard trigger bot actions such as sending messages.
+  I aligned each view with a nearby one using point-to-plane ICP at three scales. To flag unreliable alignments, I checked the smallest eigenvalue of the information matrix. In one run, the final registration RMSE averaged **0.74 mm across 49 alignments**. That measures how closely corresponding points lined up. We’d need a reference scan to evaluate the accuracy of the reconstructed face itself.
 
-**TypeScript · Next.js · Node.js · Discord.js · MySQL · Docker Compose**
+  </details>
 
-### 3D facial reconstruction · Custom orthotics
+- **Dominion Empire** is a strategy game where up to 40 bots fight over 320,000 tiles. I wrote the game code for our team of three. My favorite trick was shifting a NumPy mask in four directions to find every tile bordering a territory.
 
-How do you keep a poorly aligned frame from distorting a 3D face scan? As the primary developer on a team of five, I built a pipeline that selects 50 depth views by angle, aligns them using multi-scale ICP and looks for replacement views when alignment fails.
+### A bit more about me
 
-Across 49 alignments in one test run, the mean final registration RMSE was **0.74 mm**. The pipeline then fuses the views into a TSDF volume and extracts a mesh using Marching Cubes.
+- I tutor four first-year engineering students in linear algebra and calculus.
+- I’ve helped run Starz, a Discord community of 6,000 members.
+- I main Kazuya in Tekken 8. Debugging a missed input at 60 FPS is still debugging.
 
-**Python · NumPy · Open3D · Intel RealSense**
+### What I work with
 
-### Dominion Empire · Real-time strategy game
+**Languages** · TypeScript, JavaScript, Python, C++, C, SQL  
+**Web & infrastructure** · React, Next.js, Node.js, Express, MySQL, Docker, Linux  
+**Scientific computing** · NumPy, Open3D, MATLAB
 
-I wrote the game code for a three-person university project. Up to **40 computer-controlled opponents** compete for territory on an **800 × 400** map. I used NumPy boolean masks to find border cells and identify neighboring territory for expansion.
+### Say hi
 
-**Python · NumPy · Tkinter · Pillow**
+I’m looking for a **three-month software engineering internship starting in mid-June 2027** anywhere in the world. I’m also exploring **apprenticeships in France starting in September 2027**.
+
+[Email me](mailto:souly.jad@gmail.com) or [find me on LinkedIn](https://www.linkedin.com/in/soulaimane-jad-bajilali-470b5022a/).
