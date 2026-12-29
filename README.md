@@ -25,6 +25,7 @@ Most people call me **Souly**. I’m a computer science student at [INSA Lyon](h
 - I tutor four first-year engineering students in linear algebra and calculus.
 - I’ve helped run Starz, a Discord community of 6,000 members.
 - I main Kazuya in Tekken 8. Debugging a missed input at 60 FPS is still debugging.
+- I speak French, English, Arabic, Spanish, and a little Chinese.
 
 ### What I work with
 
