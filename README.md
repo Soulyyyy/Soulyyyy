@@ -4,7 +4,7 @@
 
 ## Hey, I’m Soulaimane Jad Bajilali 👋
 
-Most people call me **Souly**. I’m a computer science student at [INSA Lyon](https://www.insa-lyon.fr/en), graduating in 2029. I like working on both sides of a button, from how it feels to click it to what happens on the server when you do.
+Most people call me **Souly**. I’m a computer science student at [INSA Lyon](https://www.insa-lyon.fr/en), graduating in 2029. I like working on both sides of a button, how it feels to click it and what happens on the server when you do.
 
 ### Things I’ve built
 
