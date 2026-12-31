@@ -1,4 +1,4 @@
-![A Discord bot, a 3D face scan and a strategy game map](./banner.png)
+![Toppy the magician, a 3D face scan and a strategy game map](./banner.png)
 
 [![LinkedIn](./linkedin.svg)](https://www.linkedin.com/in/soulaimane-jad-bajilali-470b5022a/) [![Email](./email.svg)](mailto:souly.jad@gmail.com) [![Toppy](./toppy.svg)](https://toppy.app)
 
@@ -8,7 +8,7 @@ Most people call me **Souly**. I’m a computer science student at [INSA Lyon](h
 
 ### Things I’ve built
 
-- **[Toppy](https://toppy.app)** is a Discord bot and web dashboard I built and deployed on my own. My favorite detail is the save bar. Change a role, edit a welcome message, switch the XP system on, and you can still save or discard everything in one click.
+- **[Toppy](https://github.com/Soulyyyy/Toppy-Showcase)** ([live app](https://toppy.app)) is a Discord bot and web dashboard I built and deployed on my own. My favorite detail is the save bar. Change a role, edit a welcome message, switch the XP system on, and you can still save or discard everything in one click.
 - **3D facial reconstruction** was a five-person project to help design custom orthotics. I wrote most of the pipeline. The tricky part was keeping details like the nose and lips sharp when combining 50 views. When a frame aligns poorly, the code looks for a replacement taken from a similar angle.
 
   <details>
