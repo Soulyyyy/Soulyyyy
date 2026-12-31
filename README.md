@@ -9,7 +9,7 @@ Most people call me **Souly**. I’m a computer science student at [INSA Lyon](h
 ### Things I’ve built
 
 - **[Toppy](https://github.com/Soulyyyy/Toppy-Showcase)** ([live app](https://toppy.app)) is a Discord bot and web dashboard I built and deployed on my own. My favorite detail is the save bar. Change a role, edit a welcome message, switch the XP system on, and you can still save or discard everything in one click.
-- **3D facial reconstruction** was a five-person project to help design custom orthotics. I wrote most of the pipeline. The tricky part was keeping details like the nose and lips sharp when combining 50 views. When a frame aligns poorly, the code looks for a replacement taken from a similar angle.
+- **[3D facial reconstruction / Project BURNOUT](https://github.com/Soulyyyy/3D-Facial-Reconstruction)** was a five-person project to help design custom orthotics. I wrote most of the pipeline. The tricky part was keeping details like the nose and lips sharp when combining 50 views. When a frame aligns poorly, the code looks for a replacement taken from a similar angle.
 
   <details>
   <summary>How do you tell when a face scan goes wrong?</summary>
@@ -18,7 +18,7 @@ Most people call me **Souly**. I’m a computer science student at [INSA Lyon](h
 
   </details>
 
-- **Dominion Empire** is a strategy game where up to 40 bots fight over 320,000 tiles. I wrote the game code for our team of three. My favorite trick was shifting a NumPy mask in four directions to find every tile bordering a territory.
+- **[Dominion Empire](https://github.com/Soulyyyy/Dominion-Empire)** is a strategy game where up to 40 bots fight over 320,000 tiles. I wrote the game code for our team of three. My favorite trick was shifting a NumPy mask in four directions to find every tile bordering a territory.
 
 ### A bit more about me
 
